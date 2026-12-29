@@ -1,0 +1,5 @@
+flask
+flask-cors
+nltk
+# The saved model was created with this version
+scikit-learn==1.6.1
